@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top, #1f2937, #0f172a 60%);
+  color: #e2e8f0;
+}
+
+.game-shell {
+  width: min(92vw, 560px);
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.85);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 14px;
+  text-align: center;
+  font-size: 28px;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+.status-bar p {
+  margin: 0;
+}
+
+#state-text {
+  color: #93c5fd;
+}
+
+#game-canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #334155;
+  background: #020617;
+}
+
+.actions {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+button {
+  border: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2563eb;
+  color: #eff6ff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.tips {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.tips p {
+  margin: 4px 0;
+}
