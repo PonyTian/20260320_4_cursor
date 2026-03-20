@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>示例官网 - 一页式网页</title>
+    <meta
+      name="description"
+      content="一个简洁、响应式的一页式网页示例，可直接部署为静态站点。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#home">WebStart</a>
+        <nav>
+          <a href="#features">功能</a>
+          <a href="#about">关于</a>
+          <a href="#contact">联系</a>
+        </nav>
+        <button id="theme-toggle" aria-label="切换主题">🌙</button>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">快速上线 · 轻量部署</p>
+            <h1>帮你快速搭建一个漂亮的网页</h1>
+            <p class="subtitle">
+              这是一个可直接使用的静态网页模板，支持响应式布局和深色模式，适合作为产品介绍页或个人主页。
+            </p>
+            <div class="cta-group">
+              <a class="btn primary" href="#contact">立即开始</a>
+              <a class="btn ghost" href="#features">查看功能</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>上线流程</h2>
+            <ol>
+              <li>编辑文案与品牌色</li>
+              <li>部署到静态托管平台</li>
+              <li>绑定域名并发布</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2>核心功能</h2>
+          <div class="feature-grid">
+            <article class="feature-item">
+              <h3>响应式布局</h3>
+              <p>在手机、平板和桌面端都有良好的阅读与交互体验。</p>
+            </article>
+            <article class="feature-item">
+              <h3>可维护样式</h3>
+              <p>使用清晰的结构化 CSS，便于后续改色、改版与扩展。</p>
+            </article>
+            <article class="feature-item">
+              <h3>轻量交互</h3>
+              <p>原生 JavaScript 实现主题切换，无需引入额外依赖。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-alt">
+        <div class="container">
+          <h2>关于这个页面</h2>
+          <p>
+            如果你需要，我也可以在这个基础上继续帮你加：表单提交、接入后端接口、登录系统、管理后台等。
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>联系我</h2>
+          <p>邮箱：hello@example.com</p>
+          <p>微信：webstart-demo</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> WebStart. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
